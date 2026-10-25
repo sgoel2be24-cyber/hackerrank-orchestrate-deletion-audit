@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local run artifacts
+.cache/
+*.zip
+.DS_Store
+
+# submission artifacts (built from the committed tree)
+submission/
