@@ -20,6 +20,20 @@ contract, and the verifier that checks every decision the agent makes.
 | 518 test requests (no labels) | 0 citations after `audit_at`, 0 unknown evidence ids; a fresh unzip reproduces `output.csv` 518/518 |
 | Without any model (no API key) | the run still passes the contract; 501/518 rows equal the full run |
 
+## Final result
+
+**#33 of 4,090, 82.0/100.** Output and code together scored 53.4/60, 4th of 4,090.
+
+| Score | Result |
+|---|---|
+| Output CSV | 28.8 / 30 |
+| Code | 24.6 / 30 |
+| Interview | 22.5 / 30 |
+| Chat transcript | 6.1 / 10 |
+| **Total** | **82.0 / 100** |
+
+The top three scored 88.6, 88.5 and 87.6.
+
 ## Setup
 
 Python 3.12.

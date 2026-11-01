@@ -6,6 +6,9 @@ remediation and verification steps that cite evidence captured at or before each
 
 Private repository. The dataset, the output file, the agent traces and any credentials are not included.
 
+**Final result: #33 of 4,090, 82.0/100** (output 28.8/30, code 24.6/30, interview 22.5/30, transcript 6.1/10).
+Output and code together scored 53.4/60, 4th of 4,090.
+
 ## 1. Design principle
 
 **Models interpret; code controls.** Models read screenshots and PDFs, classify request intent across six
